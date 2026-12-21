@@ -3,22 +3,72 @@
 **Developed by Rahil Ahmar**
 
 ## Week 1 – Prepare the Notes
-# Week 1 | Prepare the notes
-Rahil Ahmar
 
-## Google Colab
-Open Prepare_notes.ipynb at https://colab.research.google.com using File > Upload notebook. Run all cells and select both PDFs from notes when prompted. The last cell downloads chunks.json. Use a fresh runtime for a different set of notes.
+## Project Overview
 
-## Local run
-From this folder run:
+This project extracts text from PDF documents, cleans unnecessary content, and converts it into searchable text chunks for an AI-powered study assistant.
+
+## Technologies Used
+
+- Python
+- PyMuPDF
+- Google Colab
+- JSON
+- GitHub
+
+## Features
+
+- PDF text extraction
+- Text cleaning
+- Removal of headers and footers
+- Text chunking
+- Metadata preservation
+- Keyword-based searching
+
+## Input Files
+
+- Lists.pdf
+- Strings.pdf
+
+## Output
+
+```text
+Lists.pdf page 1 - 1 | words 320
+Strings.pdf page 1 - 1 | words 317
+Search result: Strings.pdf 1
 ```
-python -m pip install -r requirements.txt
+
+## Results
+
+| Parameter | Result |
+|-----------|--------|
+| PDF Files Processed | 2 |
+| Total Chunks | 2 |
+| Total Words | 637 |
+| Output Format | JSON |
+| Status | Successful |
+
+## Output File
+
+[View chunks.json](chunks.json)
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
 python prepare.py
 ```
-Replace the sample PDFs in notes with your own text-based PDFs if needed. Scans require OCR. Review extracted text because repeated edge lines can sometimes be meaningful.
 
-## Method
-The two original Python study sheets cover lists and strings. PyMuPDF reads pages in order. The script strips page numbers, the sample header and repeated edge lines, then normalises whitespace. Each document is split independently into windows of up to 400 words with 50 words repeated between adjacent windows. A final window may be shorter. Both sample documents fit in a single window each. Each JSON record includes the source filename, first and last page (starting at 1), ID, word count and text. Search matches all query words regardless of case.
+## Learning Outcomes
 
-## Submission
-Upload this extracted folder under week1 in your GitHub repository. Open the folder on GitHub and copy its URL. Check that the reviewer can access it.
+- PDF processing using Python
+- Text preprocessing and cleaning
+- Text chunking techniques
+- JSON data handling
+- GitHub project management
+
+## Author
+
+**Rahil Ahmar**  
+B.Tech Bioinformatics  
+SHUATS
