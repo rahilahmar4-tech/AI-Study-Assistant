@@ -1,3 +1,8 @@
+# AI Study Assistant
+
+**Developed by Rahil Ahmar**
+
+## Week 1 – Prepare the Notes
 # Week 1 | Prepare the notes
 Rahil Ahmar
 
